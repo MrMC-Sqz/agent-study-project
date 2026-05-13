@@ -6,15 +6,20 @@
 
 ## 使用方式
 1. 先读 `agent-learning-roadmap.md` 了解全局目标。  
-2. 再按周学习 `agent-week1.md` 到 `agent-week4.md`。  
+2. 再按周学习 `../lessons/week1.ipynb` 到 `../lessons/week4.ipynb`。  
 3. 每天只做当天内容，不跳课。  
-4. 每周 Day7 做整合与复盘，修完再进下一周。
+4. 每周 Day7 做整合与复盘，修完再进下一周。  
+5. 每周作业提交以 `../assignments/weekX/homework.ipynb` 为准。
 
 ## 文件跳转
-- Week 1: [agent-week1.md](./agent-week1.md)
-- Week 2: [agent-week2.md](./agent-week2.md)
-- Week 3: [agent-week3.md](./agent-week3.md)
-- Week 4: [agent-week4.md](./agent-week4.md)
+- Week 1 课程: [week1.ipynb](../lessons/week1.ipynb)
+- Week 2 课程: [week2.ipynb](../lessons/week2.ipynb)
+- Week 3 课程: [week3.ipynb](../lessons/week3.ipynb)
+- Week 4 课程: [week4.ipynb](../lessons/week4.ipynb)
+- Week 1 作业: [homework.ipynb](../assignments/week1/homework.ipynb)
+- Week 2 作业: [homework.ipynb](../assignments/week2/homework.ipynb)
+- Week 3 作业: [homework.ipynb](../assignments/week3/homework.ipynb)
+- Week 4 作业: [homework.ipynb](../assignments/week4/homework.ipynb)
 - 总纲: [agent-learning-roadmap.md](./agent-learning-roadmap.md)
 
 ## 先修关系（必须按顺序）

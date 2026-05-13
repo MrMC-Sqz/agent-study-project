@@ -1,7 +1,8 @@
 # 作业说明
 
 ## 使用方法
-- 每周完成对应的 `weekX/homework.md`。
+- 每周完成对应的 `weekX/homework.ipynb`（主提交通道）。
+- `weekX/homework.md` 为 Legacy 文字版，仅做备查。
 - 完成后复制 `submission-template.md`，命名为 `weekX-submission-你的名字.md`。
 - 把你的结果、截图、关键代码贴进去并提交到 Git。
 

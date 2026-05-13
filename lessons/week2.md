@@ -1,3 +1,5 @@
+> Legacy：本文件已迁移到 `week2.ipynb`，此处保留为文字备查版本。
+
 # Week 2：LangGraph 编排与 AutoGen 多 Agent 协作
 
 ## 周目标

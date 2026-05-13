@@ -1,3 +1,5 @@
+> Legacy：本文件已迁移到 `week1.ipynb`，此处保留为文字备查版本。
+
 # Week 1：Agent 基础与单 Agent 最小闭环
 
 ## 周目标

@@ -1,3 +1,5 @@
+> Legacy：本作业已迁移到 `homework.ipynb`，此处保留为文字备查版本。
+
 # Week 1 作业：单 Agent 最小闭环
 
 ## 目标

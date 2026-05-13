@@ -1,3 +1,5 @@
+> Legacy：本作业已迁移到 `homework.ipynb`，此处保留为文字备查版本。
+
 # Week 3 作业：RAG、评测与观测
 
 ## 目标

@@ -1,3 +1,5 @@
+> Legacy：本作业已迁移到 `homework.ipynb`，此处保留为文字备查版本。
+
 # Week 2 作业：编排与多 Agent 协作
 
 ## 目标

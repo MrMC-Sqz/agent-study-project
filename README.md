@@ -12,8 +12,8 @@
 ```text
 agent-study-project/
 ├─ docs/                  # 路线图与导航
-├─ lessons/               # 每周教学手册（Week1~Week4）
-├─ assignments/           # 每周作业与提交模板
+├─ lessons/               # 每周教学 Notebook（week1~week4.ipynb）
+├─ assignments/           # 每周作业 Notebook + 历史 md
 ├─ projects/
 │  └─ final-project/      # 终期项目说明与交付物
 ├─ scripts/               # 可选脚本（评测/统计/自动化）
@@ -22,9 +22,13 @@ agent-study-project/
 
 ## 学习顺序
 1. 先看 `docs/agent-teaching-index.md`
-2. 再按顺序学习 `lessons/week1.md` -> `week4.md`
-3. 每周完成 `assignments/weekX/homework.md`
+2. 再按顺序学习 `lessons/week1.ipynb` -> `lessons/week4.ipynb`
+3. 每周完成 `assignments/weekX/homework.ipynb`
 4. 最后完成 `projects/final-project/README.md` 规定的交付
+
+## 兼容说明（Legacy）
+- `lessons/*.md` 和 `assignments/week*/homework.md` 已保留为历史文字版备查。
+- 日常学习与提交以 `.ipynb` 为主。
 
 ## 建议工作流（Git）
 1. 每天学习前先 `git pull`（如果有远程仓库）

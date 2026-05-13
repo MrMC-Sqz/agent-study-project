@@ -1,3 +1,5 @@
+> Legacy：本作业已迁移到 `homework.ipynb`，此处保留为文字备查版本。
+
 # Week 4 作业：MCP + 安全基线 + 最终演示
 
 ## 目标
